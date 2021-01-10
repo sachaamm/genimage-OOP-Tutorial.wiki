@@ -1,13 +1,14 @@
-## Mon premier objet avec un cas pratique, le type Humain
+## Ma première classe et mon premier objet avec un cas pratique, le type Humain
 
 Je peux donc créer un objet en utilisant le mot clé class
 ```cs
+// Ma classe
 class Humain {
   string nom;
   int age;
 }
 
-Humain toto;
+Humain toto; // Mon objet toto de type Humain
 ```
 
 Comme on peut le voir, la déclaration d'un objet peut se faire via le mot clé class.

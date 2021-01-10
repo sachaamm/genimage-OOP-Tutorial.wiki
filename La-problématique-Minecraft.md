@@ -11,7 +11,7 @@ Cette approche à l'avantage d'être concise et simple à utiliser. Lorsqu'on ra
 
 
 
-En revanche, l'utilisation d'un Vector3 n'est pas optimal quand on sait qu'un Vector3 est un objet contenant une position x,y et z flottante. Or, les blocs dans Minecraft sont positionnés sur des valeurs discrètes, ( comme dans une grille ou le nombre de possibilités est restreint, contrairement à un nombre flottant qui peut venir se positionner sur des positions flottantes c'est à dire n'importe ou ). Heureusement il existe pour nous une solution, il s'agit du Vector3Int. 
+En revanche, l'utilisation d'un Vector3 n'est pas optimal quand on sait qu'un Vector3 est un objet contenant une position x,y et z flottante (float). Or, les blocs dans Minecraft sont positionnés sur des valeurs discrètes, ( comme dans une grille ou le nombre de possibilités est restreint, contrairement à un nombre flottant qui peut venir se positionner sur des positions flottantes c'est à dire n'importe où ). Heureusement il existe pour nous une solution, il s'agit du Vector3Int ! 
 On aura donc 
 ```cs
 // Vector3Int commence par une majuscule, il ne s'agit pas d'un type primitif !

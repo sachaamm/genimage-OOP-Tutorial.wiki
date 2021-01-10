@@ -1,11 +1,7 @@
 ## L'utilité de la Programmation Orientée Objet illustré par un cas concret : "la problématique Minecraft"
 Nous sommes en droit de nous demander l'utilité de l'approche de la Programmation orientée objet. Nous pouvons aborder l'exemple de **la problématique Minecraft**. Minecraft est un jeu de type sandbox, où le joueur façonne l'environnement bloc par bloc. Le joueur vient modifier cet environnement de bloc existant, et le jeu doit donc stocker cet environnement de bloc en considérant chaque l'existence de chacun des blocs à une position donnée.
 
-... On aura une méthode pour ajouter un bloc en mettant la valeur du booléen à la position 3D correspondante pour signaler la présence d'un bloc à un endroit
-
-
-
-On peut donc considérer cet environnement de blocs enregistré sommairement comme une liste de Vector3
+On peut donc considérer cet environnement de blocs sommairement comme une liste de Vector3
 
 ```cs
 // Vector3 commence par une majuscule, il ne s'agit pas d'un type primitif !

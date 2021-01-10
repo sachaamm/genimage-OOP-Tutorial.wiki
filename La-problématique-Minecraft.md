@@ -63,7 +63,7 @@ bool[,,] blocs = new bool[worldSideSize,worldSideSize,worldSideSize];
 Color[,,] blocsColors = new Color[worldSideSize,worldSideSize,worldSideSize];
 ```
 
-**J'ai maintenant 2 tableaux à 3 dimensions à gérer parallèlement.** Un contient l'existence ou non d'un bloc à une position (blocs) et un autre correspond aux couleurs des blocs de mon univers. Ce principe crée plusieurs problèmes et n'est pas une bonne approche pour plusieurs raisons. Je vais devoir gérer en parallèle 2 tableaux et des erreurs peuvent ainsi se produire. Laissez-moi illustrer ce principe avec un cas d'usage. 
+**J'ai maintenant 2 tableaux à 3 dimensions à gérer parallèlement.** Un contient l'existence ou non d'un bloc à une position (blocs) et un autre correspond aux couleurs des blocs de mon univers. **Cette approche crée plusieurs problèmes et n'est pas la bonne pour plusieurs raisons**. Je vais devoir gérer en parallèle 2 tableaux et des erreurs peuvent ainsi se produire. Laissez-moi illustrer ce principe avec un cas d'usage. 
 Je souhaite récupérer la couleur d'un cube à une position pour l'afficher. Mais, suite à un oubli, je n'ai pas encore défini la valeur de la couleur du bloc à cette position. 
 Quand j'essaierai d'afficher un cube et d'accéder à sa valeur, je vais donc avoir un NullPointerException.
 

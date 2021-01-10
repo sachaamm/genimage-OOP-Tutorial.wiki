@@ -8,20 +8,23 @@ Nous sommes en droit de nous demander l'utilité de l'approche de la Programmati
 On peut donc considérer cet environnement de blocs enregistré sommairement comme une liste de Vector3
 
 ```cs
-List<Vector3> blocs = new List<Vector3>(); // Vector3 commence par une majuscule, il ne s'agit pas d'un type primitif !
+// Vector3 commence par une majuscule, il ne s'agit pas d'un type primitif !
+List<Vector3> blocs = new List<Vector3>(); 
 ```
 Cette méthode à l'avantage d'être concise et simple à utiliser. Lorsqu'on rajoutera un bloc dans l'environnement, on ajoutera un Vector3 qui correspondra a la position x,y et z du bloc en question.
 
 En revanche, l'utilisation d'un Vector3 n'est pas optimal quand on sait qu'un Vector3 est un objet contenant une position x,y et z flottante. Or, les blocs dans Minecraft sont positionnés sur des valeurs discrètes, ( comme dans une grille ou le nombre de possibilités est restreint, contrairement à un nombre flottant qui peut venir se positionner sur des positions flottantes c'est à dire n'importe ou ). Heureusement il existe pour nous une solution, il s'agit du Vector3Int. 
 On aura donc 
 ```cs
-List<Vector3Int> blocs = new List<Vector3Int>(); // Vector3Int commence par une majuscule, il ne s'agit pas d'un type primitif !
+// Vector3Int commence par une majuscule, il ne s'agit pas d'un type primitif !
+List<Vector3Int> blocs = new List<Vector3Int>(); 
 ```
 
 Pour avoir des performances plus effectives, on peut également utiliser un tableau en plusieurs dimensions plutôt qu'une liste.
 On peut donc considérer cet environnement de blocs enregistré comme un tableau de int à 3 dimensions, puisque comme expliqué précedemment les blocs dans Minecraft sont positionnés sur des valeurs discrètes, ( comme dans une grille ou le nombre de possibilités est restreint ).
 On pourrait donc résumer les blocs ainsi:
 ```cs
+// int et bool sont quant à eux des types primitifs
 int worldSideSize = 256;
 bool[,,] blocs = new bool [worldSideSize,worldSideSize,worldSideSize];
 ```

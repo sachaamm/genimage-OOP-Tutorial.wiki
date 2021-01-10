@@ -18,9 +18,9 @@ On aura donc
 List<Vector3Int> blocs = new List<Vector3Int>(); 
 ```
 
-L'utilisation d'une Liste n'est également pas optimal comparé à d'autres systèmes pour enregistrer de nombreuses valeurs.
-Pour avoir des performances plus effectives, on peut par exemple utiliser un tableau en plusieurs dimensions plutôt qu'une liste.
-On peut donc considérer cet environnement de blocs enregistré comme un tableau de int à 3 dimensions, puisque comme expliqué précédemment les blocs dans Minecraft sont positionnés sur des valeurs discrètes, ( comme dans une grille ou le nombre de possibilités est restreint ).
+L'utilisation d'une **Liste** n'est également pas optimal comparé à d'autres systèmes pour enregistrer de nombreuses valeurs.
+Pour avoir des performances plus effectives, on peut par exemple utiliser un **tableau à plusieurs dimensions** plutôt qu'une liste.
+On peut donc considérer cet environnement de blocs enregistré comme un tableau de int à 3 dimensions, puisque comme expliqué précédemment, les blocs dans Minecraft sont positionnés sur des valeurs discrètes ( comme dans une grille ou le nombre de possibilités est restreint ).
 On pourrait donc résumer les blocs ainsi:
 ```cs
 // int et bool sont quant à eux des types primitifs
